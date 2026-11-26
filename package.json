@@ -1,0 +1,16 @@
+{
+  "name": "reshelf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A used-book shop built with Next.js: browse, search, cart, cash-on-delivery checkout and a sell-your-books form.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^16.4.5",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
